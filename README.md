@@ -23,13 +23,13 @@
 由于将文件自身的 `SHA-256` 写入文件并重新编译会改变文件字节，本卷采用双层校验口径：
 
 1. **加印前基线摘要（印于试卷第 1 页《注意事项》第 5 条）**
-   - `exam.tex`（加印前基线）：`09b2d0124feca14c368ea51f7c5c74a3ec87826e40682330aa6ac2e18fcae7a8`
-   - `exam.pdf`（加印前基线）：`40ceaea2f5776ed9f480bbfb42aabeb197deb53dd786a28e33a5c9db4c31ce0d`
+   - `exam.tex`（加印前基线）：`464a6b231a17d7643480b66bd5bc08c793a676107a7e27e2a9e61940b495e2c0`
+   - `exam.pdf`（加印前基线）：`ba1d27f2d3830b93a25a8a97a09b3d32916ed409168ccd1cf927df574dfb9ebd`
 2. **加印重编后的成卷文件字节摘要（可直接用 `sha256sum` 核对）**
 
 ```text
-5be805c4006c597062d5e9702ff79f3963a3c2e2b4d035fb6e3c93ce42c547f2  exam.tex
-16be403b7deea063ac89c4676fe7225c8e42eb5eaf44ddc07de2553bbbdfda71  exam.pdf
+01f4fce86cffab761e67038a5bcd354d90bdc970b831a9e89fe8429bdceacea0  exam.tex
+b6a6358de22bdcea52d226008c2609a1e1021f0c7db9d407c79d0b9884b57157  exam.pdf
 915fee833f6802120ee3d23fb9636e79900d00b9f315e0071c182fbd46474907  answer_key.tex
 7a88ed3c3b111c00c0697ea1bef543915f7f77555218413890b3fcbc57b001cd  answer_key.pdf
 7f65c5020fa73e3b052e5678dcdd0a05b4457b19a657bf2b57ed0c07d6cd4351  gaokao-exam.sty
