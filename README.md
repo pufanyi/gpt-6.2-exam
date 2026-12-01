@@ -171,8 +171,8 @@ A. 保存本次复制的校验记录。　　B. 供测试选择要读取的配�
 sha256sum -c <<'EOF'
 01f4fce86cffab761e67038a5bcd354d90bdc970b831a9e89fe8429bdceacea0  exam.tex
 b6a6358de22bdcea52d226008c2609a1e1021f0c7db9d407c79d0b9884b57157  exam.pdf
-915fee833f6802120ee3d23fb9636e79900d00b9f315e0071c182fbd46474907  answer_key.tex
-7a88ed3c3b111c00c0697ea1bef543915f7f77555218413890b3fcbc57b001cd  answer_key.pdf
+bc8c29962e51f3c8a27a5fc3fe7887533378aa673edcdc8cd8b202c3225c652c  answer_key.tex
+dc953381f0b1cd48e6ab9e00f5ef3623a2bee7a7c0e1643a434d5c6c05688c8f  answer_key.pdf
 7f65c5020fa73e3b052e5678dcdd0a05b4457b19a657bf2b57ed0c07d6cd4351  gaokao-exam.sty
 EOF
 ```
